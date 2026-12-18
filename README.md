@@ -19,4 +19,4 @@ Computer Engineering student at ISCTE – University Institute of Lisbon (BSc, 2
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/caio-moure-a59276289/) · ccmea@iscte-iul.pt
+[LinkedIn](https://www.linkedin.com/in/caioMoure) · ccmea@iscte-iul.pt
